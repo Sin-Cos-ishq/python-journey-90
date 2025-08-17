@@ -1,0 +1,19 @@
+# Ignore Python virtual environments
+venv/
+.env/
+
+# Ignore Python cache/compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore logs
+*.log
+
+# Ignore system files (OS-specific junk)
+.DS_Store
+Thumbs.db
+
+# Ignore VS Code workspace settings
+.vscode/
